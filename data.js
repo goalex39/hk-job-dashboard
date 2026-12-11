@@ -4,7 +4,7 @@
 // ============================================
 
 const META = {
-  updated: "11 Dec 2026 04:42 HKT",
+  updated: "11 Dec 2026 14:19 HKT",
   version: "v2026.04"
 };
 
@@ -41,10 +41,10 @@ const KPI_DATA = [
   },
   {
     label: "Hang Seng",
-    value: "22,443",
-    delta: "▼ -0.49%",
+    value: "22,253",
+    delta: "▼ -0.76%",
     deltaClass: "negative",
-    period: "09 Dec 2026",
+    period: "11 Dec 2026",
     source: "Yahoo Finance (^HSI)",
     sourceUrl: "https://finance.yahoo.com/quote/%5EHSI/",
     valueClass: ""
@@ -144,7 +144,7 @@ const HK_MACRO_DATA = [
     previous: "4.3%",
     trend: "▲ STRONG",
     trendClass: "positive",
-    implication: "Strong Q3 growth supports broader hiring demand, especially in consumer-facing, trade, logistics and professional services roles. Job seekers may see more openings, though hiring gains can remain uneven across sectors.",
+    implication: "Strong GDP growth should support hiring, especially in consumer-facing, professional services and trade-related roles. Job seekers may benefit from broader vacancies, although sector-specific conditions will vary.",
     sourceLabel: "C&SD GDP Q3 2026",
     sourceUrl: "https://www.censtatd.gov.hk/sc./press_release_detail.html?id=5820"
   },
@@ -155,7 +155,7 @@ const HK_MACRO_DATA = [
     previous: "3.7%",
     trend: "▼ DOWN",
     trendClass: "negative",
-    implication: "A higher unemployment rate signals softer labour-market conditions and greater competition for vacancies. Candidates should expect more selective hiring and benefit from targeting resilient sectors.",
+    implication: "The higher unemployment rate signals softer labour-market conditions and greater competition for roles. Candidates should expect more selective hiring and longer recruitment cycles in weaker sectors.",
     sourceLabel: "C&SD General Household Survey Q3 2026",
     sourceUrl: "https://www.censtatd.gov.hk/wbr/B1050001/B10500012026QQ03/att/en/B10500012026QQ03.pdf"
   },
@@ -165,10 +165,10 @@ const HK_MACRO_DATA = [
     currentClass: "",
     previous: "2.2%",
     trend: "~ SOFTENING",
-    trendClass: "neutral",
-    implication: "Easing inflation reduces pressure on real wages and household costs, but also suggests limited near-term pricing power for employers. Hiring should remain stable rather than accelerate solely because of consumer demand.",
-    sourceLabel: "C&SD CPI",
-    sourceUrl: "https://www.censtatd.gov.hk/en/press_release_detail.html?id=5816"
+    trendClass: "positive",
+    implication: "Slower inflation supports real household purchasing power and reduces wage-pressure risks for employers. Hiring demand may remain steady, though this does not by itself guarantee stronger pay growth.",
+    sourceLabel: "C&SD Statistics Dashboard",
+    sourceUrl: "https://www.censtatd.gov.hk/tc/?lang=1"
   },
   {
     indicator: "PMI (Mar 2026)",
@@ -177,18 +177,18 @@ const HK_MACRO_DATA = [
     previous: "50.2",
     trend: "▼ CONTRACTION",
     trendClass: "negative",
-    implication: "A PMI below 50 points to contracting private-sector business activity and cautious hiring intentions. Job seekers in trade, manufacturing and business services may face delayed recruitment.",
-    sourceLabel: "Hong Kong Indicators",
+    implication: "A PMI below 50 indicates contraction in private-sector business activity. Job seekers should expect cautious hiring, particularly among firms exposed to weaker demand and exports.",
+    sourceLabel: "Existing dashboard source",
     sourceUrl: "https://tradingeconomics.com/hong-kong/indicators"
   },
   {
     indicator: "Hang Seng Index",
-    current: "22,443",
+    current: "22,253",
     currentClass: "",
-    previous: "22,424",
-    trend: "~ STABLE",
-    trendClass: "neutral",
-    implication: "A broadly stable equity market offers limited evidence of a major shift in finance-sector hiring. Candidates should focus on firms with identifiable deal, risk, technology or compliance pipelines.",
+    previous: "22,443",
+    trend: "▼ DOWN",
+    trendClass: "negative",
+    implication: "The lower equity index suggests weaker market sentiment, which can restrain financial-sector bonuses, investment activity and hiring. Specialist roles remain viable, but employers may scrutinise costs more closely.",
     sourceLabel: "Existing dashboard source",
     sourceUrl: "https://www.hsi.com.hk/eng"
   },
@@ -199,7 +199,7 @@ const HK_MACRO_DATA = [
     previous: "7.2%",
     trend: "▼ DOWN",
     trendClass: "negative",
-    implication: "Higher Central office vacancy indicates continued pressure on office demand and related commercial activity. Hiring may remain subdued in traditional finance and property-linked services, while flexible-office and cost-efficiency roles may hold up better.",
+    implication: "Higher Central office vacancy points to continued pressure on prime-office demand and related business services. Hiring may remain cautious in traditional office-based sectors, while flexible and cost-efficient operations gain importance.",
     sourceLabel: "Existing dashboard source",
     sourceUrl: "https://mktgdocs.cbre.com/2299/8b9b5b3e-f5ab-45aa-ad0f-3f6bc2eb841c-397454514/Q3_2026_Hong_Kong_Office_Figur.pdf"
   },
@@ -210,9 +210,9 @@ const HK_MACRO_DATA = [
     previous: "HK$22,200",
     trend: "▼ DOWN",
     trendClass: "negative",
-    implication: "Lower median monthly earnings indicate weaker wage momentum and reduced bargaining power for job seekers. Candidates may need to weigh total compensation, progression and stability more carefully when changing roles.",
-    sourceLabel: "C&SD General Household Survey Q3 2026",
-    sourceUrl: "https://www.censtatd.gov.hk/wbr/B1050001/B10500012026QQ03/att/en/B10500012026QQ03.pdf"
+    implication: "Lower median monthly earnings indicate weaker pay conditions for the measured workforce. Job seekers may need stronger negotiation leverage or targeted skills to secure wage growth.",
+    sourceLabel: "C&SD General Household Survey Q1 2026",
+    sourceUrl: "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10500012026QQ01"
   },
   {
     indicator: "Job Vacancies",
@@ -221,7 +221,7 @@ const HK_MACRO_DATA = [
     previous: "46,042",
     trend: "▼ DOWN",
     trendClass: "negative",
-    implication: "Private-sector vacancies have declined, pointing to more restrained recruitment and a narrower pool of immediately available roles. Employers may take longer to hire and place greater emphasis on directly relevant skills.",
+    implication: "Fewer vacancies suggest reduced employer demand and more competition among applicants. Candidates should broaden target industries and prioritise roles with persistent skills shortages.",
     sourceLabel: "C&SD Vacancies Statistics June 2026",
     sourceUrl: "https://www.censtatd.gov.hk/wbr/B1050003/B10500032026QQ02/att/en/B10500032026QQ02.pdf"
   },
@@ -232,7 +232,7 @@ const HK_MACRO_DATA = [
     previous: "7.51M",
     trend: "▲ UP",
     trendClass: "positive",
-    implication: "A modestly larger population expands the potential labour supply and consumer base. Job seekers may face more competition, while sectors serving residents and households gain incremental demand.",
+    implication: "A slightly larger population expands the potential labour supply and consumer base. Hiring may benefit in healthcare, education, retail and other population-serving industries, but competition also rises.",
     sourceLabel: "C&SD Statistics and You",
     sourceUrl: "https://www.censtatd.gov.hk/en/page_235.html"
   },
@@ -241,9 +241,9 @@ const HK_MACRO_DATA = [
     current: "HK$388.4B",
     currentClass: "",
     previous: "HK$403.9B",
-    trend: "~ SOFTENING",
-    trendClass: "neutral",
-    implication: "Lower IPO activity suggests fewer near-term opportunities in equity capital markets, investment banking and listing-related professional services. Hiring may remain concentrated in selective transactions, compliance and restructuring work.",
+    trend: "▼ DOWN",
+    trendClass: "negative",
+    implication: "Lower IPO activity points to softer capital-markets demand and fewer transaction-driven opportunities. Finance professionals may see more selective hiring, with compliance, restructuring and risk skills relatively valuable.",
     sourceLabel: "Third Quarter Economic Report 2026",
     sourceUrl: "https://www.hkeconomy.gov.hk/en/pdf/26q3_pr.pdf"
   },
@@ -252,9 +252,9 @@ const HK_MACRO_DATA = [
     current: "24.2%",
     currentClass: "",
     previous: "25.1%",
-    trend: "~ FRAGILE",
-    trendClass: "neutral",
-    implication: "A lower capital ratio still indicates a substantial banking-sector buffer but leaves less room for balance-sheet expansion than before. Hiring should favour risk, regulatory, capital-management and credit-quality functions over aggressive front-office expansion.",
+    trend: "▼ DOWN",
+    trendClass: "negative",
+    implication: "A lower banking capital ratio may encourage banks to manage balance sheets and costs more carefully. Hiring should favour risk, regulatory, treasury and credit capabilities over broad-based expansion.",
     sourceLabel: "HKMA Banking Sector Performance",
     sourceUrl: "https://www.hkma.gov.hk/eng/data-publications-and-research/quarterly-bulletin-and-banking-sector-performance/"
   },
@@ -265,7 +265,7 @@ const HK_MACRO_DATA = [
     previous: "US$848M (2025)",
     trend: "— HOLD",
     trendClass: "neutral",
-    implication: "Flat fintech venture funding suggests cautious investor demand and limited broad-based startup hiring growth. Job seekers should prioritize well-funded firms and roles tied to revenue, risk, regulation or operating efficiency.",
+    implication: "Flat fintech venture funding suggests stable but cautious investment conditions. Job seekers should favour fintech employers with strong funding visibility and roles tied to revenue, compliance or operational efficiency.",
     sourceLabel: "Existing dashboard source",
     sourceUrl: "https://www.hkeconomy.gov.hk/en/situation/development/index.htm"
   }
@@ -274,14 +274,14 @@ const HK_MACRO_DATA = [
 const GLOBAL_DATA = [
   {
     indicator: "US Federal Funds Rate",
-    current: "3.75%–4.00%",
+    current: "4.00%–4.25%",
     currentClass: "",
-    previous: "3.50%–3.75%",
+    previous: "3.75%–4.00%",
     trend: "▲ UP",
     trendClass: "negative",
-    implication: "Higher US rates keep Hong Kong borrowing costs elevated under the linked exchange-rate system, which may restrain investment and hiring. Job seekers should favor sectors with resilient cash flow and pricing power.",
-    sourceLabel: "FRED",
-    sourceUrl: "https://fred.stlouisfed.org/series/DFEDTARL"
+    implication: "Higher US rates keep Hong Kong borrowing costs elevated through the currency peg, potentially slowing investment and hiring. Job seekers may face more cautious recruitment in rate-sensitive sectors.",
+    sourceLabel: "HKMA",
+    sourceUrl: "https://www.hkma.gov.hk/eng/news-and-media/speeches/2026/12/20261210-1/"
   },
   {
     indicator: "China GDP Growth",
@@ -290,7 +290,7 @@ const GLOBAL_DATA = [
     previous: "4.5% (Q3 2026)",
     trend: "▼ CONTRACTION",
     trendClass: "negative",
-    implication: "A sharp slowdown in China would weigh on Hong Kong’s trade, finance, retail and professional-services demand. Hiring may become more selective, while employers prioritize mainland-market, risk and productivity skills.",
+    implication: "A sharp slowdown in mainland growth could reduce cross-border demand, trade activity and business expansion affecting Hong Kong. Hiring may be more defensive, although mainland-facing technology and services roles may remain active.",
     sourceLabel: "Existing dashboard",
     sourceUrl: "https://tradingeconomics.com/china/gdp-growth/indicators"
   },
@@ -301,20 +301,20 @@ const GLOBAL_DATA = [
     previous: "49.3 (Oct 2026)",
     trend: "~ SOFTENING",
     trendClass: "negative",
-    implication: "Manufacturing remains in contraction territory despite the marginal improvement, signaling subdued mainland industrial demand. Hong Kong job seekers should expect caution in China-facing supply-chain, trading and logistics roles.",
+    implication: "Manufacturing remains in contraction territory despite a marginal improvement, limiting near-term demand for industrial and supply-chain hiring. Candidates may benefit more from opportunities in services, technology and domestic-demand sectors.",
     sourceLabel: "China NBS",
     sourceUrl: "http://www.stats.gov.cn/english/"
   },
   {
     indicator: "USD/HKD Exchange",
-    current: "7.833",
+    current: "7.831",
     currentClass: "",
-    previous: "7.832",
+    previous: "7.833",
     trend: "~ STABLE",
     trendClass: "neutral",
-    implication: "The Hong Kong dollar remains near the weak side of its linked-rate range, preserving exchange-rate stability but keeping imported funding costs high. Hiring effects are limited overall, with finance and treasury roles likely to remain active.",
+    implication: "The HK dollar remains within the linked-exchange-rate range, providing currency stability for employers and workers. Hiring conditions are therefore more influenced by interest rates and demand than by exchange-rate volatility.",
     sourceLabel: "HKMA",
-    sourceUrl: "https://www.hkma.gov.hk/eng/monetary-stability/monetary-base/convertibility-ust/"
+    sourceUrl: "https://www.hkma.gov.hk/media/eng/publication-and-research/bulletin/202609/E_Half-yearly_202609.pdf"
   },
   {
     indicator: "US-China Tariffs",
@@ -323,7 +323,7 @@ const GLOBAL_DATA = [
     previous: "30% China goods; 10% US goods",
     trend: "▲ EXPANDING",
     trendClass: "positive",
-    implication: "Lower bilateral trade barriers should reduce uncertainty for exporters, logistics firms and multinational supply chains. Hiring could improve in trade-related roles, though companies may continue diversifying production locations.",
+    implication: "Lower bilateral trade barriers would support exporters, logistics, compliance and professional-services activity connected to US-China commerce. Hiring could improve in internationally exposed firms, though policy uncertainty remains a risk.",
     sourceLabel: "White House",
     sourceUrl: "https://www.whitehouse.gov/"
   },
@@ -332,9 +332,9 @@ const GLOBAL_DATA = [
     current: "Trump-Xi summit Sep 2026; tariff cuts and AI dialogue agreed",
     currentClass: "",
     previous: "Trump-Xi summit Sep 2026; truce extended to Jan 2027",
-    trend: "▲ UP",
+    trend: "▲ EXPANDING",
     trendClass: "positive",
-    implication: "Improved diplomatic engagement supports business confidence and cross-border technology cooperation. Hong Kong candidates with AI, compliance, international trade and bilingual China-US expertise may benefit most.",
+    implication: "Improved diplomatic engagement may reduce downside risks for Hong Kong’s trade, finance and technology sectors. Employers may regain confidence in cross-border projects, particularly in AI and advanced technology.",
     sourceLabel: "White House",
     sourceUrl: "https://www.whitehouse.gov/"
   },
@@ -345,7 +345,7 @@ const GLOBAL_DATA = [
     previous: "US$527B",
     trend: "▲ SURGING",
     trendClass: "positive",
-    implication: "Rapid AI investment should support hiring in data centres, semiconductors, cloud infrastructure, software, cybersecurity and finance. Job seekers should build practical AI and technology-commercialisation skills.",
+    implication: "Accelerating AI investment should increase demand for data-centre, cloud, semiconductor, engineering, finance and specialist technology talent. Job seekers with AI-adjacent skills may see stronger opportunities, although hiring will be concentrated in high-skill roles.",
     sourceLabel: "J.P. Morgan Global Research",
     sourceUrl: "https://www.jpmorgan.com/insights/global-research/artificial-intelligence"
   },
@@ -356,8 +356,8 @@ const GLOBAL_DATA = [
     previous: "2026 Scheme launched",
     trend: "▲ EXPANDING",
     trendClass: "positive",
-    implication: "Deeper GBA integration broadens opportunities in innovation, professional services, logistics and cross-border operations. Candidates with mainland networks, regulatory knowledge and mobility may gain an advantage.",
-    sourceLabel: "Hong Kong Policy Address",
+    implication: "Deepening GBA integration should create more cross-border opportunities in innovation, professional services, logistics and advanced manufacturing. Hong Kong candidates with mainland-market knowledge and mobility may benefit most.",
+    sourceLabel: "2026 Policy Address",
     sourceUrl: "https://www.policyaddress.gov.hk/2026/en/chapter3.html"
   },
   {
@@ -367,13 +367,40 @@ const GLOBAL_DATA = [
     previous: "AI talent categories to be explored; GBA graduate pathway extended two years",
     trend: "▲ EXPANDING",
     trendClass: "positive",
-    implication: "More flexible talent arrangements should widen the pool of technology specialists and support startup hiring. Local job seekers may face stronger competition but gain more opportunities in AI, innovation and technology-enabled services.",
-    sourceLabel: "Hong Kong Policy Address",
-    sourceUrl: "https://www.policyaddress.gov.hk/2026/en/chapter3.html"
+    implication: "Broader and more flexible talent pathways should support hiring by technology start-ups and increase competition for specialised AI skills. Local job seekers may benefit from expanding technology ecosystems, while employers gain access to a wider talent pool.",
+    sourceLabel: "2026 Policy Address",
+    sourceUrl: "https://www.policyaddress.gov.hk/2026/public/pdf/policy/policy-full_en.pdf"
   }
 ];
 
 const NEWS_DATA = [
+  {
+    headline: "Hong Kong could pause fish-pond filling for tech hub if bird numbers fall sharply",
+    date: "2026-12-11",
+    source: "SCMP",
+    url: "https://www.scmp.com/news/hong-kong/health-environment/article/3377644/hong-kong-could-pause-fish-pond-filling-tech-hub-if-bird-numbers-fall-sharply",
+    category: "POLICY & REGULATION",
+    impact: "Possible delays or adjustments to fish-pond filling could slow parts of the San Tin Technopole and Northern Metropolis development timeline, creating uncertainty for construction and related hiring. However, the project’s long-term innovation and technology employment potential remains intact, while environmental planning may generate demand for ecological and compliance specialists.",
+    sentiment: "neutral"
+  },
+  {
+    headline: "Hong Kong braces for heavy rain and thunderstorms as monsoon brings chill",
+    date: "2026-12-11",
+    source: "SCMP",
+    url: "https://www.scmp.com/news/hong-kong/article/3377664/hong-kong-braces-heavy-rain-and-thunderstorms-monsoon-brings-chill",
+    category: "LOCAL EMPLOYMENT",
+    impact: "Heavy rain and thunderstorms may temporarily disrupt commuting, outdoor work, retail foot traffic and business operations, particularly in construction, logistics and tourism. The short-term employment effect is limited unless severe weather causes extended closures or infrastructure disruption.",
+    sentiment: "neutral"
+  },
+  {
+    headline: "Face value: how are mainland Chinese clients helping remake Hong Kong’s beauty scene?",
+    date: "2026-12-11",
+    source: "SCMP",
+    url: "https://www.scmp.com/news/hong-kong/society/article/3377641/face-value-how-are-mainland-chinese-clients-helping-remake-hong-kongs-beauty-scene",
+    category: "CHINA MAINLAND",
+    impact: "Growing mainland Chinese demand is supporting Hong Kong’s beauty, medical-aesthetics and medical-tourism sectors, increasing opportunities for clinicians, beauty professionals, customer-service staff, marketers and mainland-focused sales roles. Stricter clinic licensing may constrain some employers but should also raise demand for qualified and compliant practitioners.",
+    sentiment: "positive"
+  },
   {
     headline: "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
     date: "2026-12-10",
@@ -1066,85 +1093,58 @@ const NEWS_DATA = [
     category: "GLOBAL",
     impact: "The US decision to rename a California forest has no material direct effect on Hong Kong employment. Any impact would be limited to broader political and media attention surrounding US governance, with no clear implications for local hiring.",
     sentiment: "neutral"
-  },
-  {
-    headline: "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-    date: "2026-12-05",
-    source: "SCMP",
-    url: "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
-    category: "TRADE & GEOPOLITICS",
-    impact: "The F-16 crash over the Strait of Hormuz highlights elevated geopolitical and energy-shipping risks in a major trade corridor. Hong Kong employers in shipping, logistics, insurance and commodities may face higher costs and uncertainty, potentially restraining hiring if disruption persists.",
-    sentiment: "negative"
-  },
-  {
-    headline: "Should AI critique writing and check uniforms in Hong Kong schools?",
-    date: "2026-12-05",
-    source: "SCMP",
-    url: "https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools",
-    category: "TECHNOLOGY & AI",
-    impact: "Debate over using AI to critique student writing and check school uniforms may increase demand for education-technology, AI governance, data-protection and technology-assurance roles. It could also raise concerns for educators and administrative staff if automated monitoring substitutes for parts of their work.",
-    sentiment: "neutral"
-  },
-  {
-    headline: "Hong Kong accountant institute hacked, data of 110,000 current, ex-members leaked",
-    date: "2026-12-05",
-    source: "SCMP",
-    url: "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
-    category: "DATA GOVERNANCE & PRIVACY",
-    impact: "The leak of data belonging to about 110,000 current and former Hong Kong accountants may weaken trust in the affected institution and increase regulatory and reputational pressure. Demand should rise for cybersecurity, incident response, privacy compliance and IT risk professionals, while the accounting sector faces added operational burdens.",
-    sentiment: "negative"
   }
 ];
 
 const JOBS_DATA = [
   {
-    title: "Operations Officer",
+    title: "C++ Developer (Market Date/Quant Strategy/Market Connectivity)",
     company: "See listing",
     location: "Hong Kong",
     salary: "Not disclosed",
-    desc: "Operations Officer",
+    desc: "C++ Developer (Market Date/Quant Strategy/Market Connectivity)",
     source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Operations_Officer.id24856473",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-C_Developer_Market_DateQuant_StrategyMarket_Connectivity.id24835140",
     posted: "11 Dec 2026"
   },
   {
-    title: "Identity and Access Management Analyst (Associate) - IT - 12 months Contract",
+    title: "MIDDLE OFFICE & INVESTMENT OPERATIONS DIRECTOR",
     company: "See listing",
     location: "Hong Kong",
     salary: "Not disclosed",
-    desc: "Identity and Access Management Analyst (Associate) - IT - 12 months Contract",
+    desc: "MIDDLE OFFICE & INVESTMENT OPERATIONS DIRECTOR",
     source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Identity_and_Access_Management_Analyst_Associate_-_IT_-_12_months_Contract.id25004065",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-MIDDLE_OFFICE__INVESTMENT_OPERATIONS_DIRECTOR.id25002273",
     posted: "11 Dec 2026"
   },
   {
-    title: "Assistant Vice President, Corporate Responsibility & Foundation",
+    title: "Sr. Asso, Digital Service Delivery, Consumer Banking",
     company: "See listing",
     location: "Hong Kong",
     salary: "Not disclosed",
-    desc: "Assistant Vice President, Corporate Responsibility & Foundation",
+    desc: "Sr. Asso, Digital Service Delivery, Consumer Banking",
     source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Assistant_Vice_President_Corporate_Responsibility__Foundation.id25004073",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Sr_Asso_Digital_Service_Delivery_Consumer_Banking.id25004564",
     posted: "11 Dec 2026"
   },
   {
-    title: "(Senior) Systems Analyst - Post-Trade Systems (12-months Renewable Contract)",
+    title: "AVP/Sr Assoc, Complaint Management, Institutional Banking Group",
     company: "See listing",
     location: "Hong Kong",
     salary: "Not disclosed",
-    desc: "(Senior) Systems Analyst - Post-Trade Systems (12-months Renewable Contract)",
+    desc: "AVP/Sr Assoc, Complaint Management, Institutional Banking Group",
     source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Senior_Systems_Analyst_-_Post-Trade_Systems_12-months_Renewable_Contract.id25004068",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-AVPSr_Assoc_Complaint_Management_Institutional_Banking_Group.id25004569",
     posted: "11 Dec 2026"
   },
   {
-    title: "Assistant Vice President, Market Risk Management",
+    title: "Analyst to AVP, Assistant Relationship Manager, Treasures Private Client, Private Banking",
     company: "See listing",
     location: "Hong Kong",
     salary: "Not disclosed",
-    desc: "Assistant Vice President, Market Risk Management",
+    desc: "Analyst to AVP, Assistant Relationship Manager, Treasures Private Client, Private Banking",
     source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Assistant_Vice_President_Market_Risk_Management.id25004072",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Analyst_to_AVP_Assistant_Relationship_Manager_Treasures_Private_Client_Private_Banking.id25004563",
     posted: "11 Dec 2026"
   },
   {
@@ -1205,6 +1205,56 @@ const JOBS_DATA = [
     desc: "Search all data governance and data protection jobs in Hong Kong on Indeed.",
     source: "Indeed",
     url: "https://hk.indeed.com/jobs?q=data+governance&l=Hong+Kong",
+    posted: "11 Dec 2026"
+  },
+  {
+    title: "Operations Officer",
+    company: "See listing",
+    location: "Hong Kong",
+    salary: "Not disclosed",
+    desc: "Operations Officer",
+    source: "eFinancialCareers",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Operations_Officer.id24856473",
+    posted: "11 Dec 2026"
+  },
+  {
+    title: "Identity and Access Management Analyst (Associate) - IT - 12 months Contract",
+    company: "See listing",
+    location: "Hong Kong",
+    salary: "Not disclosed",
+    desc: "Identity and Access Management Analyst (Associate) - IT - 12 months Contract",
+    source: "eFinancialCareers",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Identity_and_Access_Management_Analyst_Associate_-_IT_-_12_months_Contract.id25004065",
+    posted: "11 Dec 2026"
+  },
+  {
+    title: "Assistant Vice President, Corporate Responsibility & Foundation",
+    company: "See listing",
+    location: "Hong Kong",
+    salary: "Not disclosed",
+    desc: "Assistant Vice President, Corporate Responsibility & Foundation",
+    source: "eFinancialCareers",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Assistant_Vice_President_Corporate_Responsibility__Foundation.id25004073",
+    posted: "11 Dec 2026"
+  },
+  {
+    title: "(Senior) Systems Analyst - Post-Trade Systems (12-months Renewable Contract)",
+    company: "See listing",
+    location: "Hong Kong",
+    salary: "Not disclosed",
+    desc: "(Senior) Systems Analyst - Post-Trade Systems (12-months Renewable Contract)",
+    source: "eFinancialCareers",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Senior_Systems_Analyst_-_Post-Trade_Systems_12-months_Renewable_Contract.id25004068",
+    posted: "11 Dec 2026"
+  },
+  {
+    title: "Assistant Vice President, Market Risk Management",
+    company: "See listing",
+    location: "Hong Kong",
+    salary: "Not disclosed",
+    desc: "Assistant Vice President, Market Risk Management",
+    source: "eFinancialCareers",
+    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Assistant_Vice_President_Market_Risk_Management.id25004072",
     posted: "11 Dec 2026"
   },
   {
@@ -1998,16 +2048,6 @@ const JOBS_DATA = [
     posted: "05 Dec 2026"
   },
   {
-    title: "C++ Developer (Market Date/Quant Strategy/Market Connectivity)",
-    company: "See listing",
-    location: "Hong Kong",
-    salary: "Not disclosed",
-    desc: "C++ Developer (Market Date/Quant Strategy/Market Connectivity)",
-    source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-C_Developer_Market_DateQuant_StrategyMarket_Connectivity.id24835140",
-    posted: "05 Dec 2026"
-  },
-  {
     title: "Assistant Vice President, Information Technology Audit",
     company: "See listing",
     location: "Hong Kong",
@@ -2145,16 +2185,6 @@ const JOBS_DATA = [
     desc: "Specialist, Product Sales, Bancassurance, SME Banking",
     source: "eFinancialCareers",
     url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Specialist_Product_Sales_Bancassurance_SME_Banking.id24985306",
-    posted: "03 Dec 2026"
-  },
-  {
-    title: "Sr. Asso, Digital Service Delivery, Consumer Banking",
-    company: "See listing",
-    location: "Hong Kong",
-    salary: "Not disclosed",
-    desc: "Sr. Asso, Digital Service Delivery, Consumer Banking",
-    source: "eFinancialCareers",
-    url: "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Sr_Asso_Digital_Service_Delivery_Consumer_Banking.id24966315",
     posted: "03 Dec 2026"
   },
   {
